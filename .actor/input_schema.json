@@ -1,0 +1,31 @@
+{
+  "title": "LATAM & Spain Procurement Monitor Input",
+  "type": "object",
+  "schemaVersion": 1,
+  "properties": {
+    "feedUrls": {
+      "title": "Official Tender Feed or Listing URLs",
+      "type": "array",
+      "description": "Atom/RSS XML feeds (e.g. Spain PLACSP contrataciondelestado.es) or public HTML tender tables.",
+      "editor": "stringList",
+      "minItems": 1
+    },
+    "keywords": {
+      "title": "Filter Keywords (Optional)",
+      "type": "array",
+      "description": "Case-insensitive keywords to match in title or summary (e.g. ['software', 'cloud', 'mantenimiento']). Empty = return all.",
+      "editor": "stringList",
+      "default": []
+    },
+    "maxItems": {
+      "title": "Max Tenders to Output",
+      "type": "integer",
+      "default": 100,
+      "minimum": 1,
+      "maximum": 1000
+    }
+  },
+  "required": [
+    "feedUrls"
+  ]
+}

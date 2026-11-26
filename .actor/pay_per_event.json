@@ -1,0 +1,14 @@
+{
+  "events": {
+    "actor-start": {
+      "eventTitle": "Actor Start",
+      "eventDescription": "Flat initialization charge per run.",
+      "eventPriceUsd": 5e-05
+    },
+    "tender-extracted": {
+      "eventTitle": "Public Tender Extracted",
+      "eventDescription": "Charged per normalized public procurement notice pushed to dataset.",
+      "eventPriceUsd": 0.005
+    }
+  }
+}

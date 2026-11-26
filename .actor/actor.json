@@ -1,0 +1,13 @@
+{
+  "actorSpecification": 1,
+  "name": "latam-spain-procurement-tender-monitor",
+  "title": "LATAM & Spain Public Procurement / Licitaciones Extractor (MCP)",
+  "description": "Zero-browser HTTP-only public tender & procurement feed extractor for Spain (PLACSP Atom/CODICE), Argentina (COMPR.AR), Chile, and RSS/HTML tender portals. Built for AI Agents (MCP) and B2B sales alerts.",
+  "version": "1.0",
+  "buildTag": "latest",
+  "defaultMemoryMbytes": 256,
+  "minMemoryMbytes": 256,
+  "maxMemoryMbytes": 512,
+  "input": "./input_schema.json",
+  "dockerfile": "../Dockerfile"
+}
